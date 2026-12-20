@@ -1,0 +1,96 @@
+Last login: Thu Dec 17 14:19:33 on ttys000
+sisiliawong@tsadmins-MacBook-Pro ~ % open .
+sisiliawong@tsadmins-MacBook-Pro ~ % cs project-python 
+zsh: command not found: cs
+sisiliawong@tsadmins-MacBook-Pro ~ % cd project-python 
+sisiliawong@tsadmins-MacBook-Pro project-python % cd mouse-jiggler 
+sisiliawong@tsadmins-MacBook-Pro mouse-jiggler % python3 -m venv venv    
+sisiliawong@tsadmins-MacBook-Pro mouse-jiggler % source venv/bin/activate
+((venv) ) sisiliawong@tsadmins-MacBook-Pro mouse-jiggler % pip install pyautogui 
+Collecting pyautogui
+  Downloading PyAutoGUI-0.9.54.tar.gz (61 kB)
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... done
+  Preparing metadata (pyproject.toml) ... done
+Collecting pyobjc-core (from pyautogui)
+  Downloading pyobjc_core-13.1-cp312-cp312-macosx_10_13_universal2.whl.metadata (2.8 kB)
+Collecting pyobjc-framework-quartz (from pyautogui)
+  Downloading pyobjc_framework_quartz-13.1-cp312-cp312-macosx_10_13_universal2.whl.metadata (3.6 kB)
+Collecting pymsgbox (from pyautogui)
+  Downloading pymsgbox-2.0.1-py3-none-any.whl.metadata (4.4 kB)
+Collecting pytweening>=1.0.4 (from pyautogui)
+  Downloading pytweening-1.2.0.tar.gz (171 kB)
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... done
+  Preparing metadata (pyproject.toml) ... done
+Collecting pyscreeze>=0.1.21 (from pyautogui)
+  Downloading pyscreeze-1.0.1.tar.gz (27 kB)
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... done
+  Preparing metadata (pyproject.toml) ... done
+Collecting pygetwindow>=0.0.5 (from pyautogui)
+  Downloading PyGetWindow-0.0.9.tar.gz (9.7 kB)
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... done
+  Preparing metadata (pyproject.toml) ... done
+Collecting mouseinfo (from pyautogui)
+  Downloading MouseInfo-0.1.3.tar.gz (10 kB)
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... done
+  Preparing metadata (pyproject.toml) ... done
+Collecting pyrect (from pygetwindow>=0.0.5->pyautogui)
+  Downloading PyRect-0.2.0.tar.gz (17 kB)
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... done
+  Preparing metadata (pyproject.toml) ... done
+Collecting rubicon-objc (from mouseinfo->pyautogui)
+  Downloading rubicon_objc-0.6.0-py3-none-any.whl.metadata (4.4 kB)
+Collecting pyperclip (from mouseinfo->pyautogui)
+  Downloading pyperclip-1.11.0-py3-none-any.whl.metadata (2.4 kB)
+Collecting pyobjc-framework-Cocoa>=13.1 (from pyobjc-framework-quartz->pyautogui)
+  Downloading pyobjc_framework_cocoa-13.1-cp312-cp312-macosx_10_13_universal2.whl.metadata (2.6 kB)
+Downloading pymsgbox-2.0.1-py3-none-any.whl (10.0 kB)
+Downloading pyobjc_core-13.1-cp312-cp312-macosx_10_13_universal2.whl (770 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 770.4/770.4 kB 3.4 MB/s eta 0:00:00
+Downloading pyobjc_framework_quartz-13.1-cp312-cp312-macosx_10_13_universal2.whl (212 kB)
+Downloading pyobjc_framework_cocoa-13.1-cp312-cp312-macosx_10_13_universal2.whl (391 kB)
+Downloading pyperclip-1.11.0-py3-none-any.whl (11 kB)
+Downloading rubicon_objc-0.6.0-py3-none-any.whl (64 kB)
+Building wheels for collected packages: pyautogui, pygetwindow, pyscreeze, pytweening, mouseinfo, pyrect
+  Building wheel for pyautogui (pyproject.toml) ... done
+  Created wheel for pyautogui: filename=pyautogui-0.9.54-py3-none-any.whl size=37684 sha256=7c051c515029fa0ee5966d3a9bbb99aab5231378dcdde347023139d0e63b8085
+  Stored in directory: /Users/sisiliawong/Library/Caches/pip/wheels/d9/d6/47/04075995b093ecc87c212c9a3dbd34e59456c6fe504d65c3e4
+  Building wheel for pygetwindow (pyproject.toml) ... done
+  Created wheel for pygetwindow: filename=pygetwindow-0.0.9-py3-none-any.whl size=11120 sha256=c203c9771c075c1092dd2beb769e6a259c7f28efc892554244f3ab06ed893b51
+  Stored in directory: /Users/sisiliawong/Library/Caches/pip/wheels/b3/39/81/34dd7a2eca5f885f1f6e2796761970daf66a2d98ac1904f5f4
+  Building wheel for pyscreeze (pyproject.toml) ... done
+  Created wheel for pyscreeze: filename=pyscreeze-1.0.1-py3-none-any.whl size=14458 sha256=358f136ac14d5f4444d6e9cc767052ca526004c60faa86e8f5db47dea7cb4e68
+  Stored in directory: /Users/sisiliawong/Library/Caches/pip/wheels/cd/3a/c2/7f2839239a069aa3c9564f6777cbb29d733720ef673f104f0d
+  Building wheel for pytweening (pyproject.toml) ... done
+  Created wheel for pytweening: filename=pytweening-1.2.0-py3-none-any.whl size=8115 sha256=32c8eebb804a708bd05420634925066958a1ca94778d08a69a3ff1d93b64e3c3
+  Stored in directory: /Users/sisiliawong/Library/Caches/pip/wheels/23/d5/13/4e9bdadbfe3c78e47c675e7410c0eed2fbb63c5ea6cf1b40e7
+  Building wheel for mouseinfo (pyproject.toml) ... done
+  Created wheel for mouseinfo: filename=mouseinfo-0.1.3-py3-none-any.whl size=10944 sha256=43c14ffd6a6f5aa2e4605a35b9e6a0d4e7028d2b2c1f10220cf972dba777c600
+  Stored in directory: /Users/sisiliawong/Library/Caches/pip/wheels/b1/9b/f3/08650eb7f00af32f07789f3c6a101e0d7fc762b9891ae843bb
+  Building wheel for pyrect (pyproject.toml) ... done
+  Created wheel for pyrect: filename=pyrect-0.2.0-py2.py3-none-any.whl size=11278 sha256=21710fa2a9c208eeaeaec43f9e99f13304835f6e7be675f5ec16e7b0a20044a9
+  Stored in directory: /Users/sisiliawong/Library/Caches/pip/wheels/0b/1e/d7/0c74bd8f60b39c14d84e307398786002aa7ddc905927cc03c5
+Successfully built pyautogui pygetwindow pyscreeze pytweening mouseinfo pyrect
+Installing collected packages: pytweening, pyscreeze, pyrect, pyperclip, rubicon-objc, pyobjc-core, pymsgbox, pygetwindow, pyobjc-framework-Cocoa, mouseinfo, pyobjc-framework-quartz, pyautogui
+Successfully installed mouseinfo-0.1.3 pyautogui-0.9.54 pygetwindow-0.0.9 pymsgbox-2.0.1 pyobjc-core-13.1 pyobjc-framework-Cocoa-13.1 pyobjc-framework-quartz-13.1 pyperclip-1.11.0 pyrect-0.2.0 pyscreeze-1.0.1 pytweening-1.2.0 rubicon-objc-0.6.0
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+((venv) ) sisiliawong@tsadmins-MacBook-Pro mouse-jiggler % python main.py
+Mouse Jiggler Started!
+Move your mouse to stop.
+Press CTRL + C to exit.
+Manual mouse movement detected!
+Mouse Jiggler Stopped.
+((venv) ) sisiliawong@tsadmins-MacBook-Pro mouse-jiggler % python main.py
+Mouse Jiggler Started!
+Move your mouse to stop.
+Press CTRL + C to exit.
+Manual mouse movement detected!
+Mouse Jiggler Stopped.
+((venv) ) sisiliawong@tsadmins-MacBook-Pro mouse-jiggler % 
